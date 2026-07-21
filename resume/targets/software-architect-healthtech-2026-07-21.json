@@ -1,0 +1,96 @@
+{
+  "id": "software-architect-healthtech-2026-07-21",
+  "target_date": "2026-07-21",
+  "output_dir": "resume/tailored/software-architect-healthtech",
+  "output_stem": "Quang_Nguyen_Software_Architect_Healthtech_2026-07-21",
+  "expected_pages": 2,
+  "headline_id": "software-architect-healthtech",
+  "summary_ids": [
+    "architect-domain-range",
+    "requirements-to-reliability",
+    "healthtech-transfer"
+  ],
+  "experience_sections": [
+    {
+      "name": "Professional Experience",
+      "entries": [
+        {
+          "experience_id": "savoy",
+          "achievement_ids": [
+            "savoy-trading-architecture",
+            "savoy-resilient-integrations",
+            "savoy-audit-recovery",
+            "savoy-custody-payment-contribution",
+            "savoy-ai-sdlc"
+          ]
+        },
+        {
+          "experience_id": "cita",
+          "achievement_ids": [
+            "cita-agents-backend-engagement",
+            "cita-video-processing"
+          ]
+        },
+        {
+          "experience_id": "dicamon",
+          "achievement_ids": [
+            "dicamon-search-scale",
+            "dicamon-question-answering",
+            "dicamon-exam-bank",
+            "dicamon-content-automation"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Earlier Experience",
+      "entries": [
+        {
+          "experience_id": "bambooship",
+          "achievement_ids": ["bambooship-platform"]
+        },
+        {
+          "experience_id": "ecotruck",
+          "achievement_ids": ["ecotruck-order-management"]
+        },
+        {
+          "experience_id": "nfq",
+          "achievement_ids": ["nfq-seo-analyzer"]
+        },
+        {
+          "experience_id": "jayeson",
+          "achievement_ids": ["jayeson-realtime-automation"]
+        },
+        {
+          "experience_id": "shinkawa",
+          "achievement_ids": ["shinkawa-reliability"]
+        },
+        {
+          "experience_id": "gameloft",
+          "achievement_ids": ["gameloft-ports"]
+        }
+      ]
+    }
+  ],
+  "skill_ids": [
+    "architecture-leadership",
+    "languages-backend",
+    "data-reliability",
+    "security-observability",
+    "ai-cloud-quality"
+  ],
+  "education_ids": ["hcmut-computer-engineering"],
+  "section_order": [
+    "Professional Summary",
+    "Professional Experience",
+    "Earlier Experience",
+    "Skills",
+    "Education"
+  ],
+  "forbidden_terms": [
+    "HIPAA",
+    "FHIR",
+    "clinical systems",
+    "patient data"
+  ]
+}

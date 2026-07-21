@@ -1,0 +1,35 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Local environment
+.env
+.env.*
+!.env.example
+.local/
+__pycache__/
+*.py[cod]
+
+# Generated document intermediates
+build/
+rendercv_output/
+
+# Local AI and agent tooling
+.agent/
+.agents/
+.claude/
+.codex/
+.omx/
+.rtk/
+.code-review-graph/
+skills-lock.json
+AGENTS.md
+CLAUDE.md
+RTK.md

@@ -1,0 +1,15 @@
+settings:
+  render_command:
+    output_folder: build
+    typst_path: OUTPUT_FOLDER/Quang_Nguyen_CV.typ
+    pdf_path: OUTPUT_FOLDER/Quang_Nguyen_CV.pdf
+    markdown_path: OUTPUT_FOLDER/Quang_Nguyen_CV.md
+    html_path: OUTPUT_FOLDER/Quang_Nguyen_CV.html
+    png_path: OUTPUT_FOLDER/Quang_Nguyen_CV.png
+    dont_generate_markdown: false
+    dont_generate_html: false
+    dont_generate_typst: false
+    dont_generate_pdf: false
+    dont_generate_png: false
+  bold_keywords: []
+  pdf_title: Quang Nguyễn - CV

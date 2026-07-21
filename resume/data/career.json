@@ -1,0 +1,283 @@
+{
+  "identity": {
+    "name": "Quang Nguyễn",
+    "location": "Ho Chi Minh City, Vietnam",
+    "email": "nguyenthanhquang.cse@gmail.com",
+    "phone": "+84901633643",
+    "social_networks": [
+      {
+        "network": "GitHub",
+        "username": "nguyenthanhquang152"
+      }
+    ]
+  },
+  "headlines": {
+    "master": "Software Architect | Engineering Lead | AI and Backend Systems",
+    "software-architect-healthtech": "Software Architect | Engineering Lead | Distributed Systems"
+  },
+  "summaries": {
+    "architect-hands-on-14-years": {
+      "text": "Software architect and hands-on engineering lead with 14+ years building backend, cloud, data, and AI systems across regulated digital assets, EdTech, and logistics."
+    },
+    "savoy-business-compliance": {
+      "text": "Leads work across Savoy's Trading, Custody, and Payment services, translating business and compliance needs into secure service boundaries, traceable workflows, and resilient integrations."
+    },
+    "technical-leadership-production": {
+      "text": "Combines technical leadership with production coding in Java, TypeScript, Python, and Go, supported by AI-assisted development, automated tests, and adversarial review."
+    },
+    "architect-domain-range": {
+      "text": "Software architect, engineering lead, and backend engineer with 14+ years of experience across institutional digital assets, EdTech, logistics, search, and real-time data platforms."
+    },
+    "requirements-to-reliability": {
+      "text": "Translates business and compliance requirements into resilient service integrations and state-driven workflows with auditability, privacy controls, reconciliation, and data integrity."
+    },
+    "healthtech-transfer": {
+      "text": "Brings regulated-platform experience to healthtech systems where traceability, operational correctness, and technical governance shape architecture decisions."
+    }
+  },
+  "experiences": {
+    "savoy": {
+      "company": "Savoy | Digital Asset Management Platform",
+      "position": "Team Lead / Software Engineer",
+      "start_date": "2025-06",
+      "end_date": "present",
+      "achievements": {
+        "savoy-trading-architecture": {
+          "text": "Led architecture and implementation for Savoy's Trading service, unifying RFQ/OTC, currency conversion, manual booking, and multi-step settlement workflows with Java and Spring Boot."
+        },
+        "savoy-resilient-integrations": {
+          "text": "Designed resilient integration contracts from Trading into Custody, Payment, venue, ledger, and fee services using idempotency, optimistic locking, transfer correlation, retries, circuit breakers, and version-safe contracts."
+        },
+        "savoy-audit-recovery": {
+          "text": "Built actor-attributed activity logs, correlation tracing, failure-replay ledgers, and reconciliation APIs to strengthen auditability, incident recovery, and data integrity across settlement states."
+        },
+        "savoy-custody-payment-contribution": {
+          "text": "Contributed to NestJS-based Custody and Payment services with access controls, OTP/2FA, PII protection, compliance screening, transactional outbox processing, dead-letter recovery, and audit histories for regulated workflows."
+        },
+        "savoy-ai-sdlc": {
+          "text": "Drove an AI-assisted SDLC through repository context, phased architecture plans, test-first delivery, automated quality gates, adversarial code review, and cross-service contract handoffs."
+        }
+      }
+    },
+    "cita": {
+      "company": "Cita | Language Learning Mobile Application",
+      "position": "AI and Backend Engineer",
+      "start_date": "2024-07",
+      "end_date": "2025-05",
+      "achievements": {
+        "cita-agents-backend-engagement": {
+          "text": "Architected AI agents and Cloudflare-based backend services for an iOS and Android language-learning application, generating speaking scenarios and targeted exercises that increased engagement by 30%."
+        },
+        "cita-video-processing": {
+          "text": "Created a Gemini-based video-processing pipeline with LLM classification and speech-to-text, plus interactive speaking and quiz modules using TypeScript, Python, Hono, PostgreSQL, and Redis."
+        }
+      }
+    },
+    "dicamon": {
+      "company": "Dicamon | K-12 EdTech Platform",
+      "position": "Technical Manager",
+      "start_date": "2018-09",
+      "end_date": "2024-06",
+      "achievements": {
+        "dicamon-platform-leadership": {
+          "text": "Led architecture and delivery for search, question-answering, exam, and textbook platforms using Go, Python, Solr, PostgreSQL, Redis, and Strapi."
+        },
+        "dicamon-search-scale": {
+          "text": "Directed architecture for a Vietnamese and mathematical search engine handling 3M+ searches per day at 99.9% uptime; improved latency by 25% and retrieval accuracy by 20% through entity resolution, indexing, and retrieval algorithms."
+        },
+        "dicamon-question-answering": {
+          "text": "Designed a question-answering system handling 6,000+ daily queries and introduced reputation and moderation controls that reduced spam by 40%."
+        },
+        "dicamon-exam-bank": {
+          "text": "Built an exam bank with 10,000+ explained items and recommendation algorithms that increased personalization by 15%."
+        },
+        "dicamon-content-automation": {
+          "text": "Automated textbook-content imports and reduced processing time by 50%."
+        }
+      }
+    },
+    "bambooship": {
+      "company": "Bambooship | Last-Mile Delivery",
+      "position": "Technical Manager",
+      "start_date": "2019-10",
+      "end_date": "2021-01",
+      "achievements": {
+        "bambooship-platform": {
+          "text": "Delivered a last-mile platform processing 10,000+ orders per day with real-time tracking; improved data models to reduce processing errors by 30% and integrated 5+ e-commerce partners."
+        }
+      }
+    },
+    "ecotruck": {
+      "company": "Ecotruck | Trucking Ecosystem",
+      "position": "Senior Software Engineer",
+      "start_date": "2018-10",
+      "end_date": "2019-10",
+      "achievements": {
+        "ecotruck-order-management": {
+          "text": "Engineered an order-management system handling 3,000+ container orders per month; automated merchant and vendor distribution and added real-time tracking, improving operational efficiency by 20%."
+        }
+      }
+    },
+    "nfq": {
+      "company": "NFQ Asia | IT Outsourcing",
+      "position": "Senior Software Engineer",
+      "start_date": "2017-06",
+      "end_date": "2018-09",
+      "achievements": {
+        "nfq-seo-analyzer": {
+          "text": "Optimized a multilingual SEO content analyzer for English, French, German, and Spanish, improving retrieval speed by 35% through entity resolution and indexing while implementing content-suggestion algorithms."
+        }
+      }
+    },
+    "jayeson": {
+      "company": "Jayeson Solutions | Betting Systems",
+      "position": "Senior Software Engineer",
+      "start_date": "2014-01",
+      "end_date": "2017-05",
+      "achievements": {
+        "jayeson-realtime-automation": {
+          "text": "Implemented real-time data delivery and account automation using Java, Python, PostgreSQL, Redis, and Netty; accelerated data acquisition by 40% and reduced reconciliation errors by 25%."
+        }
+      }
+    },
+    "shinkawa": {
+      "company": "Shinkawa | Industrial Machinery",
+      "position": "Software Engineer",
+      "start_date": "2013-04",
+      "end_date": "2013-12",
+      "achievements": {
+        "shinkawa-reliability": {
+          "text": "Developed and optimized wire-bonder machine features to improve system reliability."
+        }
+      }
+    },
+    "gameloft": {
+      "company": "Gameloft | Game Publisher",
+      "position": "Game Developer",
+      "start_date": "2012-04",
+      "end_date": "2013-03",
+      "achievements": {
+        "gameloft-ports": {
+          "text": "Ported Amazing Spider-Man, Earthworm Jim, and Uno to flagship smartphones while preserving cross-platform behavior."
+        }
+      }
+    }
+  },
+  "skills": {
+    "architecture-leadership": {
+      "label": "Architecture and Leadership",
+      "details": "Software architecture, distributed systems, microservices, event-driven architecture, API and integration design, state-machine workflows, technical governance, team leadership"
+    },
+    "languages-backend": {
+      "label": "Languages and Backend",
+      "details": "Java, Python, Go, TypeScript, Scala, Spring Boot, NestJS, FastAPI, Hono, Fiber, Netty"
+    },
+    "data-reliability": {
+      "label": "Data and Reliability",
+      "details": "PostgreSQL, Redis, RabbitMQ, Solr, Prisma, Flyway, transactional outbox, idempotency, optimistic locking, reconciliation, retry and circuit-breaker patterns"
+    },
+    "security-observability": {
+      "label": "Security and Observability",
+      "details": "Access control, service authentication, OTP/2FA, PII protection, audit logging, correlation tracing, Grafana Cloud, OpenLLMetry, Langfuse"
+    },
+    "ai-cloud-quality": {
+      "label": "AI, Cloud, and Quality",
+      "details": "OpenAI, Gemini, Mastra, Autogen, Promptfoo, Cloudflare Workers, Queues, Hyperdrive, R2, Docker, GitHub Actions, Testcontainers, JUnit, Jest, ArchUnit, property-based and fuzz testing"
+    }
+  },
+  "education": {
+    "hcmut-computer-engineering": {
+      "institution": "Ho Chi Minh University of Technology",
+      "area": "Computer Engineering",
+      "degree": "B.S.",
+      "start_date": "2007-09",
+      "end_date": "2012-03"
+    }
+  },
+  "master": {
+    "headline_id": "master",
+    "summary_ids": [
+      "architect-hands-on-14-years",
+      "savoy-business-compliance",
+      "technical-leadership-production"
+    ],
+    "experience_sections": [
+      {
+        "name": "Professional Experience",
+        "entries": [
+          {
+            "experience_id": "savoy",
+            "achievement_ids": [
+              "savoy-trading-architecture",
+              "savoy-resilient-integrations",
+              "savoy-audit-recovery",
+              "savoy-custody-payment-contribution",
+              "savoy-ai-sdlc"
+            ]
+          },
+          {
+            "experience_id": "cita",
+            "achievement_ids": [
+              "cita-agents-backend-engagement",
+              "cita-video-processing"
+            ]
+          },
+          {
+            "experience_id": "dicamon",
+            "achievement_ids": [
+              "dicamon-platform-leadership",
+              "dicamon-search-scale",
+              "dicamon-question-answering",
+              "dicamon-exam-bank",
+              "dicamon-content-automation"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Earlier Experience",
+        "entries": [
+          {
+            "experience_id": "bambooship",
+            "achievement_ids": ["bambooship-platform"]
+          },
+          {
+            "experience_id": "ecotruck",
+            "achievement_ids": ["ecotruck-order-management"]
+          },
+          {
+            "experience_id": "nfq",
+            "achievement_ids": ["nfq-seo-analyzer"]
+          },
+          {
+            "experience_id": "jayeson",
+            "achievement_ids": ["jayeson-realtime-automation"]
+          },
+          {
+            "experience_id": "shinkawa",
+            "achievement_ids": ["shinkawa-reliability"]
+          },
+          {
+            "experience_id": "gameloft",
+            "achievement_ids": ["gameloft-ports"]
+          }
+        ]
+      }
+    ],
+    "skill_ids": [
+      "architecture-leadership",
+      "languages-backend",
+      "data-reliability",
+      "security-observability",
+      "ai-cloud-quality"
+    ],
+    "education_ids": ["hcmut-computer-engineering"],
+    "section_order": [
+      "Professional Summary",
+      "Skills",
+      "Professional Experience",
+      "Earlier Experience",
+      "Education"
+    ]
+  }
+}
